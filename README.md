@@ -1,0 +1,1 @@
+# Worst written, highly unoptimized and 0 interest chess game
